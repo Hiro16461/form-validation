@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Form Validation</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<form novalidate>
+			<label for="email"></label>
+			<span>Please enter an email address</span>
+			<input type="email" name="email" id="email" required minlength="8" />
+			<span class="error" aria-live="polite"></span>
+			<label for="country"></label>
+			<span>Please enter your country</span>
+			<input type="text" minlength="2" name="country" id="country" required />
+			<span class="error" aria-live="polite"></span>
+			<label for="postal_code"></label>
+			<span>Please enter your postal_code</span>
+			<input
+				type="text"
+				minlength="5"
+				maxlength="6"
+				name="postal_code"
+                id="postal_code"
+				required
+			/>
+            <span class="error" aria-live="polite"></span>
+			<label for="password"></label>
+			<span>Please enter your password</span>
+			<input type="password" minlength="8" name="password" id="password" required />
+            <span class="error" aria-live="polite"></span>
+			<label for="confirm_password"></label>
+			<span>Please enter your confirm password</span>
+			<input type="password" minlength="8" name="confirm_password" id="confirm_password" required />
+            <span class="error" aria-live="polite"></span>
+			<button>Submit</button>
+		</form>
+		<script src="script.js"></script>
+	</body>
+</html>
